@@ -45,7 +45,7 @@ The game uses **Sphere Collision Detection** for hitboxes. Every sword swing cre
 
 ### 🔗 Ready to start slashing?
 
-[![Play Game](https://img.shields.io/badge/⚔️_PLAY_GAME-00C9FF?style=for-the-badge&logoColor=white)](https://share.google/krlIHo91nilOfgRAa)
+[![Play Game](https://img.shields.io/badge/⚔️_PLAY_GAME-00C9FF?style=for-the-badge&logoColor=white)](https://share.google/rRSpv5YPwII0tQLlc)
 
 </div>
 
@@ -82,7 +82,7 @@ The result is a fluid, responsive experience. Because it is running in the brows
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-92FE9D?style=for-the-badge&logoColor=black)](https://share.google/krlIHo91nilOfgRAa)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-92FE9D?style=for-the-badge&logoColor=black)](https://share.google/rRSpv5YPwII0tQLlc)
 
 </div>
 
@@ -135,7 +135,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start playing today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-FF5252?style=for-the-badge&logoColor=white)](https://share.google/krlIHo91nilOfgRAa)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-FF5252?style=for-the-badge&logoColor=white)](https://share.google/rRSpv5YPwII0tQLlc)
 
 <sub>Crafted with precision and ❤️ by the ThreeJS Slashing Game community</sub>
 
